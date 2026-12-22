@@ -1,0 +1,56 @@
+# WEEK 5 – LAB 8
+# PART 3: REQUIREMENTS WITH SOURCES
+
+Project: UniRide Night Shuttle
+
+### REQ-01: Shuttle Departure at 7:35 PM
+The shuttle shall depart from the main gate at 7:35 PM on class days.
+
+Source: Class Timetable, Student A.
+
+### REQ-02: Shuttle Departure at 9:05 PM
+The shuttle shall depart from the main gate at 9:05 PM on class days.
+
+Source: Class Timetable, Student A.
+
+### REQ-03: Passenger Capacity
+The shuttle shall carry no more than 30 passengers per trip.
+
+Source: Vehicle Record, Transport In-charge.
+
+### REQ-04: Approved Pickup Point
+The shuttle pickup point shall be located inside the university campus.
+
+Source: Student A.
+
+### REQ-05: Lighting at Pickup Point
+The pickup point shall have adequate lighting during night operations.
+
+Source: Student A, Safety Incident Note.
+
+### REQ-06: Route Approval
+The proposed shuttle route shall be approved by the university security office before the service starts.
+
+Source: Transport In-charge.
+
+### REQ-07: Vehicle Availability
+The transport department shall assign one available vehicle to the night shuttle service.
+
+Source: Transport In-charge, Vehicle Record.
+
+### REQ-08: Fuel Budget
+The night shuttle schedule shall not exceed the fuel budget available for one additional trip per night.
+
+Source: Fuel Cost Sheet.
+
+### REQ-09: Departure Information
+The system shall display the scheduled shuttle departure time to evening-class students.
+
+Source: Student A.
+
+### REQ-10: Safety Incident Review
+The proposed night shuttle route shall be reviewed against the reported safety incident near the east gate.
+
+Source: Safety Incident Note, Transport In-charge.
+
+Note: All requirements are fictional examples based on the sample scenario. Confirm each statement against its actual source before submission.

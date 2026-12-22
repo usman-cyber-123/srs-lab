@@ -1,0 +1,197 @@
+[DOCUMENT]
+TITLE: Hello UniRide - Functional Requirements
+
+[[SECTION]]
+TITLE: Functional Requirements
+
+[REQUIREMENT]
+UID: REQ-001
+STATUS: Draft
+TITLE: Display available seats
+STATEMENT: The system shall display the number of available seats for each bus route.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Must
+RATIONALE: Students need to know seat availability before booking.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-01
+
+[REQUIREMENT]
+UID: REQ-002
+STATUS: Draft
+TITLE: Book a seat
+STATEMENT: The system shall allow an eligible student to book one available seat.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Must
+RATIONALE: Students need a way to reserve transport seats.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-02
+
+[REQUIREMENT]
+UID: REQ-003
+STATUS: Draft
+TITLE: Cancel a booking
+STATEMENT: When a student cancels a booking, the system shall release the reserved seat.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-03
+
+[REQUIREMENT]
+UID: REQ-004
+STATUS: Draft
+TITLE: Check fee status
+STATEMENT: The system shall display the student's current transport fee status.
+TYPE: FR
+SOURCE: INT-03
+PRIORITY: Must
+RATIONALE: Students and accounts staff need to verify payment status.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-04
+
+[REQUIREMENT]
+UID: REQ-005
+STATUS: Draft
+TITLE: Block unpaid booking
+STATEMENT: If a student's transport fee is unpaid, then the system shall not confirm the student's seat booking.
+TYPE: FR
+SOURCE: INT-03
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-05
+
+[REQUIREMENT]
+UID: REQ-006
+STATUS: Draft
+TITLE: Show trip status
+STATEMENT: While a trip is in progress, the system shall display its current status to authorised users.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-06
+
+[REQUIREMENT]
+UID: REQ-007
+STATUS: Draft
+TITLE: Start a trip
+STATEMENT: When a driver selects Start Trip, the system shall record the trip start time.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RATIONALE: The transport office needs a record of trip departures.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-07
+
+[REQUIREMENT]
+UID: REQ-008
+STATUS: Draft
+TITLE: End a trip
+STATEMENT: When a driver selects End Trip, the system shall record the trip end time.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-08
+
+[REQUIREMENT]
+UID: REQ-009
+STATUS: Draft
+TITLE: Display passenger list
+STATEMENT: The system shall display the confirmed passenger list for an assigned bus trip to authorised staff.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-09
+
+[REQUIREMENT]
+UID: REQ-010
+STATUS: Draft
+TITLE: Generate occupancy report
+STATEMENT: When the transport in-charge requests a report, the system shall display passenger occupancy by route.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Should
+RATIONALE: Occupancy information helps staff monitor transport demand.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-10
+
+[REQUIREMENT]
+UID: REQ-011
+STATUS: Draft
+TITLE: Filter routes
+STATEMENT: The system shall allow the transport in-charge to filter trip records by route.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-11
+
+[REQUIREMENT]
+UID: REQ-012
+STATUS: Draft
+TITLE: Notify booking confirmation
+STATEMENT: When a booking is confirmed, the system shall display a confirmation message to the student.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-12
+
+[REQUIREMENT]
+UID: REQ-013
+STATUS: Draft
+TITLE: Record trip delay
+STATEMENT: When a driver reports a delay, the system shall record the delay against the trip.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Could
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-13
+
+[REQUIREMENT]
+UID: REQ-014
+STATUS: Draft
+TITLE: Show bus location
+STATEMENT: While a trip is in progress, the system shall display the latest available bus location to authorised users.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RATIONALE: Students need information about the bus during their journey.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-14
+
+[REQUIREMENT]
+UID: REQ-015
+STATUS: Draft
+TITLE: Restrict personal information
+STATEMENT: If a user is not authorised, then the system shall not display private passenger information.
+TYPE: FR
+SOURCE: INT-03
+PRIORITY: Must
+RATIONALE: Passenger information must be protected from unauthorised access.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-15
+
+[[/SECTION]]
+
+
+

@@ -1,0 +1,31 @@
+# WEEK 6 – LAB 9
+# WEAK WORD REVIEW
+
+Project: UniRide
+
+1. Weak word: Fast
+   Correction: Within 3 seconds for 95% of requests.
+
+2. Weak word: Easy
+   Correction: A student shall complete a booking in under 3 minutes.
+
+3. Weak word: User-friendly
+   Correction: A first-time user shall complete a booking without assistance in a usability test.
+
+4. Weak word: Secure
+   Correction: The system shall require an authenticated account before showing private passenger information.
+
+5. Weak word: Large number
+   Correction: The system shall support at least 300 simultaneous users.
+
+6. Weak word: As soon as possible
+   Correction: The system shall display booking confirmation within 5 seconds.
+
+7. Weak word: etc.
+   Correction: List every required function separately.
+
+8. Weak word: Appropriate
+   Correction: Define the exact condition or measurable result.
+
+Conclusion:
+The requirements were reviewed for weak words, ambiguity and testability.

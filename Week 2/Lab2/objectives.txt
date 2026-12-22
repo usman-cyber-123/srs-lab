@@ -1,0 +1,39 @@
+
+WEEK 2 - LAB 2
+
+PROBLEM STATEMENT
+
+Students and staff use approximately 25 university buses on Peshawar routes. Currently, seats are registered manually using paper registers, and transport fees are paid at the accounts counter. This process takes about three working days each semester. Passengers cannot check bus locations or available seats, causing unnecessary waiting and overcrowding on some routes. Parents also cannot confirm whether their children have boarded the bus. The transport department lacks reliable information about passenger demand, making it difficult to monitor routes and plan transport services efficiently.
+
+VISION STATEMENT
+
+For students, university staff and parents who need dependable daily transport, UniRide is a campus transport management system that allows users to book seats, check fee status and monitor bus status in one place. Unlike paper registers and counter payments, UniRide provides convenient seat availability information and helps the transport office monitor passenger demand across university routes.
+
+THREE MEASURABLE OBJECTIVES
+
+Objective 1: Faster Seat Registration
+Measure: Staff hours spent registering seats at semester start.
+Target: Reduce the process from about three working days to under one hour within one term.
+
+Objective 2: Fewer Fee Disputes
+Measure: Number of fee disputes handled by the accounts office per month.
+Target: Reduce fee disputes by at least 70% within two terms.
+
+Objective 3: Less Overcrowding
+Measure: Percentage of trips with more passengers than available seats.
+Target: Keep overcrowded trips below 5% within one term.
+
+
+PROJECT SCOPE
+
+IN SCOPE:
+1. Seat booking and cancellation.
+2. Fee payment status per student.
+3. Trip start and end reporting by drivers.
+4. Passenger list for each bus for gate security.
+
+OUT OF SCOPE:
+1. Route planning and optimization.
+2. Vehicle maintenance management.
+3. Driver payroll management.
+4. Building a payment gateway.

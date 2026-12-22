@@ -1,0 +1,78 @@
+# WEEK 5 – LAB 8
+# PART 2: ELICITATION LOG
+
+Project: UniRide Night Shuttle
+
+Date: 22 December 2026
+
+## Technique 1: Document Analysis
+
+Documents reviewed:
+1. Class timetable.
+2. Fuel cost sheet.
+3. Safety incident note.
+
+### Information Obtained
+1. Evening classes finish at 6:00 PM, 7:30 PM and 9:00 PM.
+2. Only one vehicle is available.
+3. The vehicle has a capacity of 30 passengers.
+4. The fuel budget allows one additional trip per night.
+5. A safety incident was reported near the east gate last term.
+
+### Information Missed
+1. Which three areas have the most evening students?
+2. Does vehicle insurance cover night operation?
+3. Are there additional safety concerns from students?
+4. What happens if more than 30 students need transport?
+
+## Technique 2: Interview – Transport In-charge
+
+Participant: Staff Member A (Pseudonym)
+
+Duration: 10 minutes
+
+### Information Obtained
+1. Only one vehicle can be assigned to the night shuttle.
+2. The vehicle has 30 passenger seats.
+3. The transport department needs an approved route.
+4. The security office must review the proposed route.
+5. The current fuel budget supports one extra trip each night.
+
+### Information Missed
+1. Whether the driver is available every evening.
+2. Whether overtime payment is required.
+3. Whether insurance covers night operations.
+
+## Technique 3: Interview – Evening-Class Student
+
+Participant: Student A (Pseudonym)
+
+Duration: 10 minutes
+
+### Information Obtained
+1. Students need transport after evening classes.
+2. Students prefer a pickup point inside the campus.
+3. Students want a well-lit pickup location.
+4. Students are concerned about waiting after 9:00 PM.
+5. Students want clear shuttle departure information.
+
+### Information Missed
+1. The three most common student drop-off areas.
+2. How many students need the service every evening.
+3. Whether parents want arrival notifications.
+
+## Overall Elicitation Summary
+
+Total techniques used: 3
+
+1. Document analysis.
+2. Transport in-charge interview.
+3. Evening-class student interview.
+
+Total planned technique time: 35 minutes.
+
+The techniques provided information about class timings, vehicle capacity, fuel costs, operational restrictions and student safety concerns.
+
+However, more information is needed about demand, insurance, driver availability and drop-off locations.
+
+Note: This is fictional sample evidence. Replace it with actual document findings and interview notes.

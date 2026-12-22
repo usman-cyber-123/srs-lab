@@ -1,0 +1,138 @@
+[DOCUMENT]
+TITLE: Hello UniRide - Additional Requirements (16-25)
+
+[[SECTION]]
+TITLE: Additional Requirements
+
+[REQUIREMENT]
+UID: REQ-016
+STATUS: Draft
+TITLE: Seat availability response time
+STATEMENT: The system shall display available seats within 3 seconds for 95% of requests.
+TYPE: NFR
+SOURCE: SUR-01
+PRIORITY: Must
+RATIONALE: Students need timely availability information.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-16
+
+[REQUIREMENT]
+UID: REQ-017
+STATUS: Draft
+TITLE: System availability
+STATEMENT: The system shall be available at least 98% of each month between 5:00 am and 10:00 pm.
+TYPE: NFR
+SOURCE: INT-01
+PRIORITY: Must
+RATIONALE: Users need the service during transport operating hours.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-17
+
+[REQUIREMENT]
+UID: REQ-018
+STATUS: Draft
+TITLE: Multiple languages
+STATEMENT: The system shall present all user-facing screens in English, Urdu and Pashto.
+TYPE: NFR
+SOURCE: SUR-01
+PRIORITY: Should
+RATIONALE: Different users may prefer different languages.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-18
+
+[REQUIREMENT]
+UID: REQ-019
+STATUS: Draft
+TITLE: Booking completion time
+STATEMENT: The system shall allow a first-time student to complete a seat booking within 3 minutes without assistance.
+TYPE: NFR
+SOURCE: SUR-01
+PRIORITY: Should
+RATIONALE: A measurable usability target helps evaluate the booking process.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-19
+
+[REQUIREMENT]
+UID: REQ-020
+STATUS: Draft
+TITLE: Offline trip reporting
+STATEMENT: If the driver's phone has no network connection, then the system shall store the trip start or end report and submit it when connectivity returns.
+TYPE: NFR
+SOURCE: INT-01
+PRIORITY: Must
+RATIONALE: Trip records should not be lost during network interruptions.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-20
+
+[REQUIREMENT]
+UID: REQ-021
+STATUS: Draft
+TITLE: University server
+STATEMENT: The system shall run on one university-managed server.
+TYPE: CON
+SOURCE: IT-01
+PRIORITY: Must
+RATIONALE: The university infrastructure limits the deployment environment.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-21
+
+[REQUIREMENT]
+UID: REQ-022
+STATUS: Draft
+TITLE: Driver device compatibility
+STATEMENT: The driver application shall support Android 8 or later on devices with at least 2 GB of memory.
+TYPE: CON
+SOURCE: IT-01
+PRIORITY: Should
+RATIONALE: The supported device environment must be defined.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-22
+
+[REQUIREMENT]
+UID: REQ-023
+STATUS: Draft
+TITLE: Accounts data source
+STATEMENT: The system shall import transport fee status from the accounts office's daily data file.
+TYPE: CON
+SOURCE: INT-03
+PRIORITY: Must
+RATIONALE: The system must use the university's approved fee records.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-23
+
+[REQUIREMENT]
+UID: REQ-024
+STATUS: Draft
+TITLE: GPS location interface
+STATEMENT: While a trip is in progress, the system shall receive a GPS location reading at least once every 30 seconds.
+TYPE: IF
+SOURCE: INT-01
+PRIORITY: Should
+RATIONALE: The system needs regular location updates to show bus position.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-24
+
+[REQUIREMENT]
+UID: REQ-025
+STATUS: Draft
+TITLE: SMS gateway interface
+STATEMENT: When a booking is confirmed, the system shall send a confirmation message through the university-approved SMS gateway.
+TYPE: IF
+SOURCE: INT-02
+PRIORITY: Should
+RATIONALE: The SMS gateway provides an external communication service.
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-25
+
+[[/SECTION]]
+

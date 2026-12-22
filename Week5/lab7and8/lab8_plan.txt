@@ -1,0 +1,49 @@
+# WEEK 5 – LAB 8
+# PART 1: ELICITATION PLAN
+
+Project: UniRide Night Shuttle
+
+Date: 22 December 2026
+
+## Objective
+To identify student transport needs, vehicle availability, operational costs and safety requirements for the university night shuttle.
+
+## Selected Techniques
+
+### 1. Document Analysis
+Target: Class timetable, fuel cost sheet and safety incident note.
+
+Reason: Documents provide existing information about class timings, operating costs and previous safety problems.
+
+Planned Time: 15 minutes.
+
+### 2. Interview – Transport In-charge
+Target: Transport in-charge.
+
+Reason: The transport in-charge understands vehicle availability, routes, operational limitations and budget.
+
+Planned Time: 10 minutes.
+
+### 3. Interview – Evening-Class Student
+Target: Evening-class student.
+
+Reason: The student can explain travel times, waiting problems and safety concerns.
+
+Planned Time: 10 minutes.
+
+### 4. Prototype
+Decision: Skipped.
+
+Reason: No specific screen-design question needs testing at this stage.
+
+Planned Time: 0 minutes.
+
+## Planned Schedule
+
+1. Document analysis: 15 minutes.
+2. Transport in-charge interview: 10 minutes.
+3. Student interview: 10 minutes.
+4. Review findings and record requirements: 15 minutes.
+5. Final review and submission: 5 minutes.
+
+Total: 55 minutes of planned work, including review.

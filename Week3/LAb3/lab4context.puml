@@ -1,0 +1,57 @@
+
+@startuml
+left to right direction
+
+rectangle "UniRide System" as S
+
+actor "Student Commuters" as ST
+actor "University Staff" as US
+actor "Bus Drivers" as D
+actor "Transport In-charge" as T
+actor "Accounts Staff" as A
+actor "Parents" as P
+actor "Gate Security Staff" as G
+actor "Students with Mobility Needs" as M
+
+rectangle "University IT Department" as IT
+rectangle "Vice Chancellor's Office" as VC
+rectangle "Traffic Authority" as TA
+rectangle "SMS Gateway Provider" as SMS
+
+ST --> S : Booking requests, cancellations
+S --> ST : Booking status, bus status
+
+US --> S : Seat requests, passenger details
+S --> US : Seat availability, fee status
+
+D --> S : Trip start and end reports
+S --> D : Passenger lists, trip details
+
+T --> S : Route and allotment information
+S --> T : Occupancy and demand reports
+
+A --> S : Fee records
+S --> A : Fee status and payment reports
+
+P --> S : Linked-student enquiries
+S --> P : Boarding and delay notices
+
+S --> G : Passenger lists per bus
+G --> S : Boarding confirmation records
+
+M --> S : Accessibility requests
+S --> M : Accessible seat availability
+
+IT --> S : System configuration rules
+S --> IT : Error and system status reports
+
+VC --> S : Transport policy information
+S --> VC : Project and performance reports
+
+TA --> S : Transport regulations
+S --> TA : Compliance information
+
+S --> SMS : Message requests
+SMS --> S : Message delivery status
+
+@enduml

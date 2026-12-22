@@ -1,0 +1,96 @@
+# WEEK 5 – LAB 7
+# PART 2: PROTOTYPE WALKTHROUGH
+# PROJECT: UNIRIDE
+
+Prototype ID: PROTO-01  
+Participant: Student A (Pseudonym)  
+Date: 22 December 2026  
+Task: Review three UniRide screens and identify missing information.
+
+## Screen 1: Student Seat Booking
+
+**Gap 1:**  
+The screen does not explain what happens when all seats are occupied.
+
+Participant feedback: "What will happen if all bus seats are already booked?"
+
+Requirement found:  
+The system shall offer a waiting list when a trip has no available seats.
+
+Source: PROTO-01
+
+**Gap 2:**  
+The screen does not clearly explain the fee status before booking.
+
+Participant feedback: "I want to check whether my transport fee is paid before booking."
+
+Requirement found:  
+The system shall display the student's fee status before confirming a seat.
+
+Source: PROTO-01
+
+**Gap 3:**  
+The screen does not explain the cancellation deadline.
+
+Participant feedback: "How will I know the last time to cancel my seat?"
+
+Requirement found:  
+The system shall show the cancellation cut-off time before a student cancels a booking.
+
+Source: PROTO-01
+
+## Screen 2: Driver Trip Start
+
+**Gap 4:**  
+The screen assumes that the driver always has an internet connection.
+
+Participant feedback: "Sometimes the internet is unavailable. The trip record should not be lost."
+
+Requirement found:  
+The system shall retain a trip start or end report when the network is unavailable and submit it when connectivity returns.
+
+Source: PROTO-01
+
+**Gap 5:**  
+The screen does not show how many passengers are expected on the trip.
+
+Participant feedback: "I need to know the passenger count before starting the trip."
+
+Requirement found:  
+The system shall show the expected passenger count before the driver starts a trip.
+
+Source: PROTO-01
+
+## Screen 3: Transport In-charge Dashboard
+
+**Gap 6:**  
+The dashboard does not provide a clear way to compare route occupancy.
+
+Participant feedback: "I want to see which routes have more passengers on different dates."
+
+Requirement found:  
+The system shall allow the transport in-charge to filter passenger occupancy by route and date.
+
+Source: PROTO-01
+
+## Walkthrough Summary
+
+Six possible gaps were identified across the three screens.
+
+### Participant's Actual Feedback (Sample)
+
+The participant suggested that the booking screen should provide clear fee information and a waiting-list option. The participant also suggested showing passenger counts to drivers and adding route filters to the transport dashboard.
+
+### Changes Made to the Prototype (Sample)
+
+1. Added a waiting-list option to the student booking screen.
+2. Added a fee-status section.
+3. Added cancellation deadline information.
+4. Added passenger count to the driver screen.
+5. Added route and date filters to the in-charge dashboard.
+
+### Final Result
+
+The walkthrough identified six possible missing requirements. These improvements can make UniRide easier to use for students, drivers and transport staff.
+
+**Record status:** Fictional practice example. Replace participant feedback and changes with the results of your actual walkthrough.

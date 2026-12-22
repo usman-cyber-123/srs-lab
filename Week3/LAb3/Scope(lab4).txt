@@ -1,0 +1,30 @@
+
+WEEK 3 - LAB 4
+UNIRIDE SYSTEM SCOPE
+
+1. IN-SCOPE CAPABILITIES
+
+1. Seat booking and cancellation.
+2. Displaying student and staff fee status.
+3. Recording bus trip start and end reports.
+4. Providing bus location and delay information.
+5. Generating passenger lists for gate security.
+6. Managing routes, seat allotments and passenger demand reports.
+
+2. OUT-OF-SCOPE CAPABILITIES
+
+1. Route optimization.
+2. Vehicle maintenance management.
+3. Driver payroll management.
+4. Building a payment gateway.
+
+3. ASSUMPTIONS
+
+1. Buses can provide location information to the system.
+2. The accounts office can provide updated fee records.
+3. Most students and staff can access a basic phone or university kiosk.
+
+4. CONSTRAINTS
+
+1. Mobile internet connectivity may be intermittent and power cuts may occur.
+2. The system must operate within the university's available IT budget and hosting resources.

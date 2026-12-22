@@ -1,0 +1,36 @@
+# WEEK 5 – LAB 8
+# PART 4: UNKNOWNS AND ASSUMPTIONS
+
+Project: UniRide Night Shuttle
+
+## Three Open Unknowns
+
+### UNKNOWN-01: Student Demand
+Question: How many students need the night shuttle every evening?
+
+Reason: The exact number of evening passengers is not available.
+
+### UNKNOWN-02: Insurance Coverage
+Question: Does the vehicle insurance cover night-time operation?
+
+Reason: The insurance policy has not been reviewed.
+
+### UNKNOWN-03: Driver Availability
+Question: Is the driver available to operate the shuttle after evening classes?
+
+Reason: The driver's evening availability has not been confirmed.
+
+## Three Assumptions
+
+### ASSUMPTION-01
+It is assumed that a 30-seat vehicle will be available every class night.
+
+### ASSUMPTION-02
+It is assumed that evening class timings will remain the same throughout the semester.
+
+### ASSUMPTION-03
+It is assumed that the driver and university security office will cooperate with the night shuttle service.
+
+## Conclusion
+
+Three important unknowns and three temporary assumptions have been identified. These points require further investigation before finalising the UniRide night shuttle requirements.

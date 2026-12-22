@@ -1,0 +1,98 @@
+# WEEK 6 – LAB 10
+# PART 2: AMBIGUITY LOG
+
+Project: UniRide Transport Management System
+
+## Defect 1: Weak Word
+
+Defective statement:
+The system should be fast.
+
+Defect:
+Weak word – fast and should.
+
+Corrected statement:
+The system shall display available seats within 3 seconds for 95% of requests.
+
+## Defect 2: Multiple Requirements
+
+Defective statement:
+The system shall support payments, refunds and receipts.
+
+Defect:
+Several requirements in one statement.
+
+Corrected statements:
+1. The system shall display the student's payment status.
+2. The system shall record approved refunds.
+3. The system shall generate a payment receipt.
+
+## Defect 3: And/Or
+
+Defective statement:
+Students and/or staff may cancel bookings.
+
+Defect:
+Unclear use of and/or.
+
+Corrected statement:
+The system shall allow an authenticated student or staff member to cancel their own booking.
+
+## Defect 4: Open List
+
+Defective statement:
+The system shall support booking, cancellation, changes, etc.
+
+Defect:
+The word etc. does not identify all functions.
+
+Corrected statement:
+The system shall allow students to book, change and cancel their seat reservations.
+
+## Defect 5: Design Wording
+
+Defective statement:
+The system shall use a modern database.
+
+Defect:
+Specifies vague design wording instead of the required outcome.
+
+Corrected statement:
+The system shall retain transport booking records for at least two years.
+
+## Defect 6: No Number
+
+Defective statement:
+The system shall support a large number of users.
+
+Defect:
+No measurable number.
+
+Corrected statement:
+The system shall support at least 300 simultaneous users.
+
+## Defect 7: Vague Availability
+
+Defective statement:
+The system shall be available most of the time.
+
+Defect:
+Vague measurement.
+
+Corrected statement:
+The system shall be available at least 98% of each month between 5:00 am and 10:00 pm.
+
+## Defect 8: Unclear Security
+
+Defective statement:
+The system shall be secure.
+
+Defect:
+No measurable security condition.
+
+Corrected statement:
+The system shall require an authenticated user account before displaying private passenger information.
+
+## Conclusion
+
+Eight ambiguous statements were identified and corrected. The corrected statements are clearer, measurable and easier to test.

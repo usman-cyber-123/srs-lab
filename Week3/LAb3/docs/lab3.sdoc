@@ -1,0 +1,93 @@
+[DOCUMENT]
+TITLE: Hello UniRide - Stakeholder Analysis
+
+[[SECTION]]
+TITLE: Stakeholder Identification
+
+[REQUIREMENT]
+UID: STK-01
+TITLE: Student commuters
+STATEMENT: Category: User. Interest: High. Influence: High. Concerns: Getting a seat, avoiding overcrowding and knowing whether the bus is available. Strategy: Manage closely through regular feedback and consultation.
+
+[REQUIREMENT]
+UID: STK-02
+TITLE: University staff commuters
+STATEMENT: Category: User. Interest: High. Influence: Medium. Concerns: Reaching the university on time and having reliable transport. Strategy: Keep informed through updates and feedback sessions.
+
+[REQUIREMENT]
+UID: STK-03
+TITLE: Transport in-charge
+STATEMENT: Category: Operator. Interest: High. Influence: High. Concerns: Fewer complaints and control over route allotment. Strategy: Manage closely through interviews and regular reviews.
+
+[REQUIREMENT]
+UID: STK-04
+TITLE: Bus drivers
+STATEMENT: Category: User. Interest: High. Influence: Medium. Concerns: Clear passenger lists, correct trip information and manageable workloads. Strategy: Keep informed through regular instructions and feedback.
+
+[REQUIREMENT]
+UID: STK-05
+TITLE: Accounts office staff
+STATEMENT: Category: Operator. Interest: High. Influence: Medium. Concerns: Accurate fee records and fewer payment disputes. Strategy: Keep informed through regular updates and reviews.
+
+[REQUIREMENT]
+UID: STK-06
+TITLE: University IT department
+STATEMENT: Category: Operator. Interest: Medium. Influence: High. Concerns: System reliability, security and manageable technical support. Strategy: Manage closely through technical meetings and reviews.
+
+[REQUIREMENT]
+UID: STK-07
+TITLE: Parents of student commuters
+STATEMENT: Category: Affected. Interest: High. Influence: Low. Concerns: Knowing whether their children are travelling safely. Strategy: Keep informed through appropriate transport updates.
+
+[REQUIREMENT]
+UID: STK-08
+TITLE: University gate security staff
+STATEMENT: Category: Affected. Interest: Medium. Influence: Low. Concerns: Checking passenger lists and maintaining orderly entry. Strategy: Keep informed through clear instructions and updates.
+
+[REQUIREMENT]
+UID: STK-09
+TITLE: Vice chancellor's office
+STATEMENT: Category: Sponsor. Interest: Low. Influence: High. Concerns: University reputation, costs and overall project success. Strategy: Keep satisfied through brief progress reports.
+
+[REQUIREMENT]
+UID: STK-10
+TITLE: Traffic authority
+STATEMENT: Category: Regulator. Interest: Low. Influence: High. Concerns: Compliance with transport rules and public safety. Strategy: Keep satisfied through necessary compliance information.
+
+[REQUIREMENT]
+UID: STK-11
+TITLE: Students with mobility needs
+STATEMENT: Category: Affected. Interest: High. Influence: Low. Concerns: Accessible transport and fair access to available seats. Strategy: Keep informed and collect their feedback.
+
+[REQUIREMENT]
+UID: STK-12
+TITLE: SMS gateway provider
+STATEMENT: Category: Supplier. Interest: Low. Influence: Medium. Concerns: Clear service requirements and reliable service operation. Strategy: Monitor through service agreements and occasional reviews.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Power Interest Grid
+
+[REQUIREMENT]
+UID: GRID-01
+TITLE: Keep Satisfied
+STATEMENT: STK-09 - Vice chancellor's office. STK-10 - Traffic authority. These stakeholders have high influence but low interest in day-to-day system operations.
+
+[REQUIREMENT]
+UID: GRID-02
+TITLE: Manage Closely
+STATEMENT: STK-01 - Student commuters. STK-03 - Transport in-charge. STK-06 - University IT department. These stakeholders require close engagement because of their high interest or influence.
+
+[REQUIREMENT]
+UID: GRID-03
+TITLE: Keep Informed
+STATEMENT: STK-02 - University staff commuters. STK-04 - Bus drivers. STK-05 - Accounts office staff. STK-07 - Parents of student commuters. STK-08 - University gate security staff. STK-11 - Students with mobility needs. These stakeholders need regular information and communication.
+
+[REQUIREMENT]
+UID: GRID-04
+TITLE: Monitor
+STATEMENT: STK-12 - SMS gateway provider. This stakeholder has low interest and medium influence and should be monitored through service agreements and occasional reviews.
+
+[[/SECTION]]
+

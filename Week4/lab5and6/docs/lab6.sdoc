@@ -1,0 +1,113 @@
+[DOCUMENT]
+TITLE: Hello UniRide - Week 4 Lab 6
+
+[[SECTION]]
+TITLE: Draft Needs
+
+[REQUIREMENT]
+UID: NEED-01
+TITLE: Seat availability visibility
+STATEMENT: The transport in-charge needs to know which seats are occupied and available on each route.
+STATUS: Draft
+SOURCE: INT-01
+
+[REQUIREMENT]
+UID: NEED-02
+TITLE: Transport allocation control
+STATEMENT: The transport in-charge needs to maintain control over the allocation of students to buses.
+STATUS: Draft
+SOURCE: INT-01
+
+[REQUIREMENT]
+UID: NEED-03
+TITLE: Parent bus status information
+STATEMENT: Parents need to know whether a bus is delayed or operating as expected.
+STATUS: Draft
+SOURCE: INT-01
+
+[REQUIREMENT]
+UID: NEED-04
+TITLE: Fee verification
+STATEMENT: The accounts staff need confirmation that a student's transport fee is paid before the seat is confirmed.
+STATUS: Draft
+SOURCE: INT-01
+
+[REQUIREMENT]
+UID: NEED-05
+TITLE: Student seat choice
+STATEMENT: Students need to choose a suitable bus and seat according to their travel schedule.
+STATUS: Draft
+SOURCE: INT-02
+
+[REQUIREMENT]
+UID: NEED-06
+TITLE: Student seat availability
+STATEMENT: Students need to know which seats are available before travelling to the transport office.
+STATUS: Draft
+SOURCE: INT-02
+
+[REQUIREMENT]
+UID: NEED-07
+TITLE: Bus delay information
+STATEMENT: Students need to know when their bus is delayed before leaving for the bus stop.
+STATUS: Draft
+SOURCE: INT-02
+
+[REQUIREMENT]
+UID: NEED-08
+TITLE: Booking cancellation
+STATEMENT: Students need the ability to cancel a seat when they are unable to travel.
+STATUS: Draft
+SOURCE: INT-02
+
+[REQUIREMENT]
+UID: NEED-09
+TITLE: Fee payment status
+STATEMENT: Students need to know whether their transport fee payment has been received.
+STATUS: Draft
+SOURCE: INT-02
+
+[REQUIREMENT]
+UID: NEED-10
+TITLE: Parent arrival information
+STATEMENT: Parents need information about the expected arrival of the bus.
+STATUS: Draft
+SOURCE: INT-03
+
+[REQUIREMENT]
+UID: NEED-11
+TITLE: Student information privacy
+STATEMENT: Parents need their child's personal information to remain private from unrelated people.
+STATUS: Draft
+SOURCE: INT-03
+
+[REQUIREMENT]
+UID: NEED-12
+TITLE: Restricted information access
+STATEMENT: Parents need bus and student information to be available only to authorised people.
+STATUS: Draft
+SOURCE: INT-03
+
+[REQUIREMENT]
+UID: NEED-13
+TITLE: Accurate route occupancy
+STATEMENT: The transport in-charge needs accurate information about passenger numbers on each route.
+STATUS: Draft
+SOURCE: INT-01
+
+[REQUIREMENT]
+UID: NEED-14
+TITLE: Same-day seat booking
+STATEMENT: Students need to book a seat on the day they decide to travel, when a seat is available.
+STATUS: Draft
+SOURCE: INT-02
+
+[REQUIREMENT]
+UID: NEED-15
+TITLE: Location privacy
+STATEMENT: Students need their location information to remain private outside the relevant trip.
+STATUS: Draft
+SOURCE: INT-03
+
+[[/SECTION]]
+

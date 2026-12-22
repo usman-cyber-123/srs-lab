@@ -1,0 +1,124 @@
+# WEEK 5 – LAB 7
+# PART 3: WORKSHOP PLAN
+# PROJECT: UNIRIDE TRANSPORT MANAGEMENT SYSTEM
+
+Workshop Title:  
+Identifying Problems in the University Transport System
+
+Duration:  
+45 minutes
+
+## Workshop Participants
+
+1. Workshop Facilitator: Ahmad Khan
+2. Note Taker: Student B
+3. Student Commuter: Student A
+4. Student Commuter: Student C
+5. Student Commuter: Student D
+6. Transport Representative: Staff Member A
+
+## Workshop Objective
+
+The objective is to identify, group and prioritise problems experienced by students and staff when using university transport.
+
+## Workshop Agenda
+
+### 0–5 Minutes: Introduction and Rules
+
+Activity:
+Explain the workshop purpose and introduce participants.
+
+Method:
+Explain brainstorming rules and the problem being discussed.
+
+### 5–15 Minutes: Silent Writing
+
+Activity:
+Each participant writes transport problems on separate sticky notes.
+
+Method:
+One problem per sticky note.
+
+Sample problems:
+- Difficulty finding available seats.
+- Not knowing bus arrival times.
+- Problems checking fee payments.
+- Difficulty cancelling bookings.
+- Overcrowding on busy routes.
+
+### 15–25 Minutes: Affinity Grouping
+
+Activity:
+Group similar sticky notes together.
+
+Method:
+Place similar problems in the same group and give each group a title.
+
+Sample groups:
+1. Seat Booking Problems
+2. Fee and Payment Problems
+3. Bus Timing Problems
+4. Passenger Information Problems
+
+### 25–35 Minutes: Dot Voting
+
+Activity:
+Participants select the most important problem groups.
+
+Method:
+Give each participant three votes (dots). Participants place their votes on the groups they consider most important.
+
+Sample voting results:
+- Seat Booking Problems: 9 votes
+- Bus Timing Problems: 7 votes
+- Fee and Payment Problems: 5 votes
+- Passenger Information Problems: 3 votes
+
+### 35–45 Minutes: Summary
+
+Activity:
+Read the three highest-priority problem groups aloud.
+
+Method:
+Discuss the results and agree on the workshop summary.
+
+## Brainstorming Rules
+
+1. No criticism of another person's ideas.
+2. Quantity first; collect many ideas.
+3. One problem per sticky note.
+4. Respect every participant.
+5. Build on other people's ideas.
+6. Give everyone an opportunity to contribute.
+
+## Expected Workshop Results
+
+The workshop should identify and prioritise important transport problems.
+
+## Workshop Record
+
+Actual workshop date: 22 December 2026  
+Number of participants: 6  
+Facilitator: Ahmad Khan  
+Note taker: Student B
+
+### Sample Top Three Groups
+
+1. Seat Booking and Availability – 9 votes
+2. Bus Delays and Arrival Information – 7 votes
+3. Fee Verification and Payment Status – 5 votes
+
+### Additional Comments (Sample)
+
+- Student A suggested showing available seats before booking.
+- Student C suggested providing bus arrival notifications.
+- Student D suggested displaying fee payment status.
+- Staff Member A suggested maintaining accurate passenger records.
+
+## Final Workshop Summary
+
+The sample workshop identified seat booking, bus timing and fee verification as the three highest-priority problems.
+
+These findings can help guide the development of the UniRide Transport Management System.
+
+**Record status:** Fictional practice data. Replace the sample results and comments with actual workshop observations before submission.

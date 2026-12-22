@@ -1,0 +1,79 @@
+WEEK 5 – LAB 7
+
+TASK 1: DOCUMENT ANALYSIS
+
+Project: UniRide Transport Management System
+
+Date: 22 December 2026
+
+Source Document
+
+DOC-01: Sample University Transport Fee Circular and Route Sheet
+
+Hidden Rules Identified
+
+RULE-01: Distance-Based Fee
+
+Rule: Students travelling up to 10 km pay Rs. 1,500 monthly.
+
+Source: DOC-01
+
+Verification: Check the fee circular.
+
+RULE-02: Medium-Distance Fee
+
+Rule: Students travelling from 10–20 km pay Rs. 2,000 monthly.
+
+Source: DOC-01
+
+Verification: Check the fee circular.
+
+RULE-03: Long-Distance Fee
+
+Rule: Students travelling more than 20 km pay Rs. 2,500 monthly.
+
+Source: DOC-01
+
+Verification: Check the fee circular.
+
+RULE-04: Fee Deadline
+
+Rule: Monthly transport fees must be paid by the 5th of each month.
+
+Source: DOC-01
+
+Verification: Check the fee circular.
+
+RULE-05: Late Payment
+
+Rule: A late payment charge of Rs. 200 applies after the 10th.
+
+Source: DOC-01
+
+Verification: Check the fee circular.
+
+RULE-06: Bus Capacity
+
+Rule: Each bus has a maximum capacity of 40 passengers.
+
+Source: DOC-01
+
+Verification: Check the route sheet.
+
+RULE-07: Waiting Time
+
+Rule: A bus waits for a maximum of 5 minutes at a scheduled stop.
+
+Source: DOC-01
+
+Verification: Check the route sheet.
+
+RULE-08: Seat Allocation
+
+Rule: A student must have an approved booking to use a bus seat.
+
+Source: DOC-01
+
+Verification: Check the transport policy.
+
+Note: These are fictional practice rules, not verified university policies.

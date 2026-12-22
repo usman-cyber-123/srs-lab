@@ -1,0 +1,10 @@
+# WEEK 5 – LAB 8
+# HOME ASSIGNMENT
+
+## Additional Elicitation Technique: Observation
+
+I would add observation as an additional elicitation technique to my UniRide Transport Management System project. Observation means watching how students and transport staff perform their daily transport activities. I would observe students when they arrive at the bus stop, wait for the bus, register their seats and board the vehicle. I would also observe transport staff managing passenger lists and checking fee payments.
+
+This technique would help me identify problems that people might forget to mention during interviews. For example, students may wait for a long time because they do not know the bus arrival time. Staff may also face difficulties when checking paper-based passenger records. By observing these activities, I could understand the real problems and collect more accurate requirements.
+
+Observation would improve my understanding of the existing transport system and help me develop a more useful UniRide system.
